@@ -5,6 +5,8 @@ include pymartini/py.typed
 include pymartini/martini.pyi
 
 global-include *.pyx
+# Regenerate C with the NumPy headers available in the wheel build.
+exclude pymartini/martini.c
 
 recursive-include tests *
 prune tests/martini_js
